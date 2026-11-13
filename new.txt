@@ -1,0 +1,1 @@
+I want you to to update the prompt 2 file such that it will have the event level understanding of the work such that the prompt will use these input correctly to normalize the data for the specific event Ids as the mapping for the 
