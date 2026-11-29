@@ -1,0 +1,14 @@
+[
+  { "cidr": "3.0.0.0/9", "provider": "aws" },
+  { "cidr": "18.184.0.0/15", "provider": "aws" },
+  { "cidr": "52.0.0.0/11", "provider": "aws" },
+  { "cidr": "54.144.0.0/12", "provider": "aws" },
+  { "cidr": "34.64.0.0/10", "provider": "gcp" },
+  { "cidr": "35.184.0.0/13", "provider": "gcp" },
+  { "cidr": "20.0.0.0/11", "provider": "azure" },
+  { "cidr": "138.68.0.0/16", "provider": "digitalocean" },
+  { "cidr": "159.89.0.0/16", "provider": "digitalocean" },
+  { "cidr": "116.202.0.0/16", "provider": "hetzner" },
+  { "cidr": "217.182.0.0/16", "provider": "ovh" },
+  { "cidr": "198.51.100.128/25", "provider": "cloud-test" }
+]
